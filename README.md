@@ -12,7 +12,7 @@ A full-stack web application built with **React.js (Vite)**, **Node.js**, **Expr
 ## Project Structure
 
 ```text
-fsd3_try/
+fsd3-mt2/
 ├── frontend/
 │   ├── public/
 │   ├── src/
