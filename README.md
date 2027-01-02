@@ -2,6 +2,13 @@
 
 A full-stack web application built with **React.js (Vite)**, **Node.js**, **Express.js**, **MongoDB**, and **Mongoose** for submitting, tracking, searching, filtering, and resolving campus facility complaints.
 
+## Live Deployment
+
+- **Frontend**: https://campus-facility-complaint-management-mhry.onrender.com
+- **Backend API**: https://campus-facility-complaint.onrender.com
+- **API Health Check**: https://campus-facility-complaint.onrender.com/api/health
+- **Dashboard API**: https://campus-facility-complaint.onrender.com/api/dashboard
+
 ## Project Structure
 
 ```text
