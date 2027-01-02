@@ -53,11 +53,10 @@ fsd3_try/
 
 ## Database Configuration
 
-- **Target Database**: `Campus ComplaintDB`
-  - Because the database name contains a space, **URL-encode it as `%20`** in `MONGODB_URI`:
-    - Local: `mongodb://127.0.0.1:27017/Campus%20ComplaintDB`
-    - Atlas: `mongodb+srv://<username>:<password>@<cluster>.mongodb.net/Campus%20ComplaintDB?retryWrites=true&w=majority`
-  - *(Note: If your grading rubric expects no space, use `CampusComplaintDB` consistently in `MONGODB_URI`.)*
+- **Target Database**: `CampusComplaintDB`
+  - *(Note: MongoDB Atlas rejects database names containing spaces with `MongoServerError: Invalid database name`, so no space is used — this also matches the MT2 practical specification.)*
+  - Local: `mongodb://127.0.0.1:27017/CampusComplaintDB`
+  - Atlas: `mongodb+srv://<username>:<password>@<cluster>.mongodb.net/CampusComplaintDB?retryWrites=true&w=majority`
 - **Collection**: `complaints`
 - **Timestamps**: Enabled (`createdAt`, `updatedAt`)
 
@@ -99,7 +98,7 @@ Update `backend/.env` with your MongoDB connection string:
 
 ```env
 PORT=5000
-MONGODB_URI=mongodb://127.0.0.1:27017/Campus%20ComplaintDB
+MONGODB_URI=mongodb://127.0.0.1:27017/CampusComplaintDB
 CLIENT_URL=http://localhost:5173
 ```
 
@@ -146,7 +145,7 @@ npm run build
 - **Build Command**: `npm install`
 - **Start Command**: `npm start`
 - **Environment Variables**:
-  - `MONGODB_URI`: Your MongoDB Atlas URI (with `Campus%20ComplaintDB` or `CampusComplaintDB`)
+  - `MONGODB_URI`: Your MongoDB Atlas URI using database `CampusComplaintDB`
   - `CLIENT_URL`: Your deployed frontend URL (e.g. `https://your-frontend.onrender.com`)
   - *(Render automatically injects `PORT`.)*
 
